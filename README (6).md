@@ -1,11 +1,19 @@
-Preparé par
+TP Cybersécurité
+
+
+
+
+
+preparé par
 
  Lubin Gorlens
  Metelus kaindail
-
-
 3em annee sc imformatique
 Date :  décembre 2026
+
+
+
+
 
 ## exercice 1 identifions un actifs
 Organisation choisie : une petite école fictive, l’École Horizon (environ 300 élèves, 20 employés).
